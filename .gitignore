@@ -1,0 +1,48 @@
+# Cocos Creator generated caches and editor state
+library/
+local/
+temp/
+log/
+settings/local/
+.settings/
+
+# Build outputs
+build/
+dist/
+release/
+yanshifu_hotupdate/auto_build/
+
+# Generated remote assets
+**/remote-assets_*/
+
+# Node.js dependencies and logs
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE/editor directories
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs and temporary files
+*.log
+*.tmp
+~$*

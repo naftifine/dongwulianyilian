@@ -1,0 +1,11 @@
+WinDialog localization keys added:
+- win_dialog_title
+- win_dialog_subtitle
+- win_dialog_summary_text
+	(updated to accept placeholders for time and percent)
+- win_dialog_time_value
+- win_dialog_step_unit
+- win_dialog_rewards_label
+- win_dialog_view_full_rank
+- win_dialog_next_button
+- win_dialog_challenge_button

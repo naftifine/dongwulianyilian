@@ -1,0 +1,8 @@
+[
+    {"id":"2","mini_img":"2","img":"2","cost":"1000","nameKey":"skin_name_2","ps":"fall_follower"},
+    {"id":"4","mini_img":"4","img":"4","cost":"800","nameKey":"skin_name_4","ps":"fall_snow"},
+    {"id":"6","mini_img":"6","img":"6","cost":"500","nameKey":"skin_name_6","ps":"fall_leaf"},
+    {"id":"5","mini_img":"5","img":"5","cost":"500","nameKey":"skin_name_5","ps":"stars"},
+    {"id":"1","mini_img":"1","img":"1","cost":"1000","nameKey":"skin_name_1","ps":"stars2"},
+    {"id":"3","mini_img":"3","img":"3","cost":"2000","nameKey":"skin_name_3","ps":"fx"}
+]
